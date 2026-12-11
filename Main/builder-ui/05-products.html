@@ -1,0 +1,51 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css">
+<style>
+.pi{width:38px;height:38px;border-radius:8px;border:1px solid var(--line);flex:none}
+.drawer{position:absolute;right:0;top:0;bottom:0;width:440px;background:#fff;border-left:1px solid var(--line);box-shadow:-20px 0 50px rgba(40,20,90,.12);display:flex;flex-direction:column}
+.dim{position:absolute;inset:0;background:rgba(22,18,43,.18)}
+.dh{padding:16px 20px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between}
+.db{padding:16px 20px;display:flex;flex-direction:column;gap:13px;overflow:hidden;flex:1}
+.df{padding:12px 20px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}
+.vch{height:28px;padding:0 10px;border:1px solid var(--line2);border-radius:8px;display:inline-flex;align-items:center;font-size:12px;font-weight:600;color:var(--ink2)}
+.vch.on{border-color:var(--p);background:var(--p05);color:var(--p6)}
+.stock{display:inline-flex;align-items:center;gap:6px;font-size:12px}
+</style></head><body data-active="Products">
+<div class="shell" style="position:relative"><div class="main">
+ <div class="top"><div class="b md">Products</div></div>
+ <div class="content col g12">
+  <div class="row sb"><div><h1>Products</h1><div class="mut" style="margin-top:3px">48 products · shown on your Shop and Product pages automatically</div></div><div class="row g8"><span class="btn"><i data-i="upload" data-s="14"></i>Import</span><span class="btn pr"><i data-i="plus" data-s="14"></i>Add Product</span></div></div>
+  <div class="row g8"><div class="seg"><span class="on">All 48</span><span>In stock 41</span><span>Low stock 5</span><span>Hidden 2</span></div><div class="f1"></div><div class="inp ph" style="width:220px"><i data-i="search" data-s="14"></i>Search products</div><span class="btn"><i data-i="filter" data-s="14"></i>Category</span></div>
+  <div class="card" style="overflow:hidden">
+   <table class="tbl">
+    <tr><th style="width:34px"><span class="chk"></span></th><th>Product</th><th>Category</th><th>Price</th><th>Stock</th><th>Status</th></tr>
+    <tr style="background:var(--p05)"><td><span class="chk on"></span></td><td><div class="row g10"><div class="jw a pi" data-j="ring" data-w="30"></div><div><div class="b">Aria Solitaire Ring</div><div class="xs mut">SKU IG-R-1021</div></div><i data-i="star" data-s="13" data-c="#F59E0B"></i></div></td><td>Rings</td><td><b>₹48,900</b> <span class="xs mut" style="text-decoration:line-through">₹54,000</span></td><td><span class="stock"><span class="dot" style="color:var(--ok)"></span>14 in stock</span></td><td><span class="pill ok">Visible</span></td></tr>
+    <tr><td><span class="chk"></span></td><td><div class="row g10"><div class="jw d pi" data-j="ear" data-w="32"></div><div><div class="b">Pearl Drop Earrings</div><div class="xs mut">SKU IG-E-0412</div></div></div></td><td>Earrings</td><td><b>₹18,500</b></td><td><span class="stock"><span class="dot" style="color:var(--ok)"></span>32 in stock</span></td><td><span class="pill ok">Visible</span></td></tr>
+    <tr><td><span class="chk"></span></td><td><div class="row g10"><div class="jw f pi" data-j="bang" data-w="32"></div><div><div class="b">Twin Kada Bangles</div><div class="xs mut">SKU IG-B-0207</div></div></div></td><td>Bangles</td><td><b>₹1,12,000</b></td><td><span class="stock" style="color:var(--warn)"><span class="dot"></span>Only 3 left</span></td><td><span class="pill ok">Visible</span></td></tr>
+    <tr><td><span class="chk"></span></td><td><div class="row g10"><div class="jw b pi" data-j="neck" data-w="32"></div><div><div class="b">Ruby Teardrop Pendant</div><div class="xs mut">SKU IG-P-0330</div></div></div></td><td>Necklaces</td><td><b>₹36,200</b></td><td><span class="stock"><span class="dot" style="color:var(--ok)"></span>9 in stock</span></td><td><span class="pill ok">Visible</span></td></tr>
+    <tr><td><span class="chk"></span></td><td><div class="row g10"><div class="jw e pi" data-j="ring" data-w="30"></div><div><div class="b">Midnight Halo Ring</div><div class="xs mut">SKU IG-R-1044</div></div></div></td><td>Rings</td><td><b>₹72,400</b></td><td><span class="stock" style="color:var(--err)"><span class="dot"></span>Out of stock</span></td><td><span class="pill gr">Hidden</span></td></tr>
+    <tr><td><span class="chk"></span></td><td><div class="row g10"><div class="jw c pi" data-j="ear" data-w="32"></div><div><div class="b">Silver Moon Studs</div><div class="xs mut">SKU IG-E-0418</div></div></div></td><td>Earrings</td><td><b>₹6,900</b></td><td><span class="stock"><span class="dot" style="color:var(--ok)"></span>58 in stock</span></td><td><span class="pill ok">Visible</span></td></tr>
+    <tr><td><span class="chk"></span></td><td><div class="row g10"><div class="jw a pi" data-j="neck" data-w="32"></div><div><div class="b">Lakshmi Temple Necklace</div><div class="xs mut">SKU IG-N-0115</div></div></div></td><td>Necklaces</td><td><b>₹2,45,000</b></td><td><span class="stock"><span class="dot" style="color:var(--ok)"></span>4 in stock</span></td><td><span class="pill ok">Visible</span></td></tr>
+   </table>
+  </div>
+ </div>
+</div>
+<div class="dim" style="left:236px"></div>
+<aside class="drawer">
+ <div class="dh"><div><div class="xs mut">Edit product</div><h2 style="font-size:16px">Aria Solitaire Ring</h2></div><div class="row g6"><span class="btn sm"><i data-i="ext" data-s="13"></i>View on site</span><span class="btn sm icon ghost"><i data-i="x" data-s="16"></i></span></div></div>
+ <div class="db">
+  <div><div class="lbl">Photos <span class="xs mut" style="font-weight:500">· first photo is the cover</span></div>
+   <div class="row g8"><div class="jw a" data-j="ring" data-w="60" style="width:84px;height:84px;border-radius:10px;outline:2px solid var(--p);outline-offset:2px"></div><div class="jw e" data-j="ring" data-w="40" style="width:60px;height:60px;border-radius:10px"></div><div class="jw b" data-j="ring" data-w="40" style="width:60px;height:60px;border-radius:10px"></div><div style="width:60px;height:60px;border-radius:10px;border:1.5px dashed var(--line2);display:grid;place-items:center;color:var(--mut2)"><i data-i="upload" data-s="16"></i></div></div></div>
+  <div><div class="lbl">Product name</div><div class="inp">Aria Solitaire Ring</div></div>
+  <div><div class="lbl" style="justify-content:space-between">Description <span class="aim" style="font-size:11px;color:var(--p6);display:flex;gap:4px;align-items:center;font-weight:600"><i data-i="sparkles" data-s="12"></i>Write with AI</span></div><div class="ta" style="height:58px">A 0.5 ct round brilliant diamond set in 18k yellow gold, with a slim comfort-fit band. Perfect for proposals.</div></div>
+  <div class="row g10"><div class="f1"><div class="lbl">Price</div><div class="inp"><span class="mut">₹</span>54,000</div></div><div class="f1"><div class="lbl">Sale price</div><div class="inp"><span class="mut">₹</span>48,900</div></div></div>
+  <div class="row g10"><div class="f1"><div class="lbl">Category</div><div class="inp sb" style="justify-content:space-between">Rings<i data-i="chevd" data-s="14" data-c="#9A97AE"></i></div></div><div class="f1"><div class="lbl">SKU <i data-i="info" data-s="12" data-c="#9A97AE"></i></div><div class="inp">IG-R-1021</div></div><div style="width:90px"><div class="lbl">Stock</div><div class="inp">14</div></div></div>
+  <div><div class="lbl">Ring size <span class="xs mut" style="font-weight:500">· variant</span></div><div class="row g6"><span class="vch">10</span><span class="vch on">12</span><span class="vch on">14</span><span class="vch on">16</span><span class="vch">18</span><span class="vch" style="border-style:dashed;color:var(--p6)"><i data-i="plus" data-s="12"></i>&nbsp;Add option</span></div></div>
+  <div style="border:1px solid var(--line);border-radius:12px">
+   <div class="row sb" style="padding:10px 12px;border-bottom:1px solid var(--line)"><div><div class="b sm">Available to buy</div><div class="xs mut">Customers can add it to their cart</div></div><span class="tog on"></span></div>
+   <div class="row sb" style="padding:10px 12px"><div><div class="b sm">Featured product</div><div class="xs mut">Show on your Home page</div></div><span class="tog on"></span></div>
+  </div>
+ </div>
+ <div class="df"><span class="btn ghost" style="color:var(--err)"><i data-i="trash" data-s="14"></i>Delete</span><div class="row g8"><span class="btn">Cancel</span><span class="btn pr"><i data-i="check" data-s="14"></i>Save Product</span></div></div>
+</aside>
+</div>
+<script src="shell.js"></script><script src="icons.js"></script></body></html>

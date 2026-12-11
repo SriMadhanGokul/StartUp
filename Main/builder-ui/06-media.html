@@ -1,0 +1,60 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css">
+<style>
+.fold a{display:flex;align-items:center;gap:9px;height:32px;padding:0 10px;border-radius:8px;font-weight:500;color:var(--ink2);font-size:12.5px}
+.fold a.on{background:#fff;box-shadow:var(--sh);color:var(--ink);font-weight:600;border:1px solid var(--line)}
+.fold a span{margin-left:auto;font-size:11px;color:var(--mut2)}
+.mg{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.mi{border-radius:12px;overflow:hidden;background:#fff;border:1px solid var(--line);position:relative}
+.mi .im{height:112px}
+.mi .cap{padding:7px 9px;font-size:11.5px}
+.mi .cap b{display:block;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mi.sel{box-shadow:0 0 0 2px var(--p)}
+.mi .ck{position:absolute;top:8px;left:8px}
+.drop{border:1.5px dashed var(--p3);background:var(--p05);border-radius:14px;padding:14px;display:flex;align-items:center;gap:14px}
+.det{width:300px;background:#fff;border-left:1px solid var(--line);padding:18px;display:flex;flex-direction:column;gap:12px;flex:none}
+.kv{display:flex;justify-content:space-between;font-size:12px;padding:5px 0}.kv span:first-child{color:var(--mut)}
+</style></head><body data-active="Media Library">
+<div class="shell"><div class="main">
+ <div class="top"><div class="b md">Media Library</div></div>
+ <div class="row f1" style="min-height:0;align-items:stretch">
+  <div class="content col g14" style="gap:14px">
+   <div class="row sb"><div><h1>Media Library</h1><div class="mut" style="margin-top:3px">186 files · 3.2 GB used of 10 GB</div></div><div class="row g8"><div class="inp ph" style="width:220px"><i data-i="search" data-s="14"></i>Search photos</div><div class="seg"><span class="on"><i data-i="grid" data-s="14"></i></span><span><i data-i="list" data-s="14"></i></span></div><span class="btn pr"><i data-i="upload" data-s="14"></i>Upload</span></div></div>
+   <div class="row g16" style="align-items:flex-start">
+    <div class="fold col g4" style="width:180px;background:#F5F3FA;border-radius:14px;padding:8px">
+     <a><i data-i="image" data-s="15"></i>All media<span>186</span></a>
+     <a class="on"><i data-i="folder" data-s="15" data-c="#7C3AED"></i>Products<span>94</span></a>
+     <a><i data-i="folder" data-s="15"></i>Heritage Edit<span>28</span></a>
+     <a><i data-i="folder" data-s="15"></i>Banners<span>16</span></a>
+     <a><i data-i="folder" data-s="15"></i>Team &amp; Atelier<span>22</span></a>
+     <a><i data-i="folder" data-s="15"></i>Blog<span>26</span></a>
+     <a style="color:var(--p6)"><i data-i="plus" data-s="15"></i>New folder</a>
+    </div>
+    <div class="f1 col g12">
+     <div class="drop"><span style="width:40px;height:40px;border-radius:12px;background:#fff;display:grid;place-items:center;color:var(--p);box-shadow:var(--sh)"><i data-i="upload" data-s="18"></i></span><div class="f1"><div class="b">Drag photos here or <span style="color:var(--p6)">browse</span></div><div class="xs mut">JPG, PNG or WEBP up to 20 MB. We automatically resize them for fast loading.</div></div><span class="btn sm aibtn"><i data-i="sparkles" data-s="13"></i>Find free stock photos</span></div>
+     <div class="mg">
+      <div class="mi sel"><span class="chk on ck"></span><div class="im jw a" data-j="ring" data-w="70"></div><div class="cap"><b>aria-solitaire-01.jpg</b><span class="mut">1.2 MB</span></div></div>
+      <div class="mi"><div class="im jw d" data-j="ear" data-w="80"></div><div class="cap"><b>pearl-drop-front.jpg</b><span class="mut">980 KB</span></div></div>
+      <div class="mi"><div class="im jw f" data-j="bang" data-w="80"></div><div class="cap"><b>twin-kada-pair.jpg</b><span class="mut">1.6 MB</span></div></div>
+      <div class="mi"><div class="im jw b" data-j="neck" data-w="80"></div><div class="cap"><b>ruby-teardrop.jpg</b><span class="mut">1.1 MB</span></div></div>
+      <div class="mi"><div class="im jw e" data-j="ring" data-w="64"></div><div class="cap"><b>midnight-halo.jpg</b><span class="mut">2.0 MB</span></div></div>
+      <div class="mi"><div class="im jw c" data-j="ear" data-w="80"></div><div class="cap"><b>silver-moon-studs.jpg</b><span class="mut">740 KB</span></div></div>
+      <div class="mi"><div class="im jw a" data-j="neck" data-w="80"></div><div class="cap"><b>lakshmi-temple.jpg</b><span class="mut">2.4 MB</span></div></div>
+      <div class="mi"><div class="im jw d" data-j="ring" data-w="64"></div><div class="cap"><b>rose-gold-band.jpg</b><span class="mut">890 KB</span></div></div>
+      <div class="mi"><div class="im jw f" data-j="ear" data-w="80"></div><div class="cap"><b>jhumka-gold.jpg</b><span class="mut">1.3 MB</span></div></div>
+      <div class="mi"><div class="im jw b" data-j="bang" data-w="80"></div><div class="cap"><b>bridal-set-02.jpg</b><span class="mut">1.9 MB</span></div></div><div class="mi"><div class="im jw c" data-j="ring" data-w="70"></div><div class="cap"><b>platinum-band.jpg</b><span class="mut">1.0 MB</span></div></div><div class="mi"><div class="im jw a" data-j="ear" data-w="70"></div><div class="cap"><b>gold-hoops.jpg</b><span class="mut">860 KB</span></div></div><div class="mi"><div class="im jw e" data-j="neck" data-w="70"></div><div class="cap"><b>emerald-choker.jpg</b><span class="mut">2.2 MB</span></div></div><div class="mi"><div class="im jw f" data-j="ring" data-w="70"></div><div class="cap"><b>vintage-signet.jpg</b><span class="mut">1.4 MB</span></div></div><div class="mi"><div class="im jw d" data-j="bang" data-w="70"></div><div class="cap"><b>rose-cuff.jpg</b><span class="mut">1.1 MB</span></div></div>
+     </div>
+    </div>
+   </div>
+  </div>
+  <aside class="det">
+   <div class="row sb"><h2>File details</h2><i data-i="x" data-s="16" data-c="#9A97AE"></i></div>
+   <div class="jw a" data-j="ring" data-w="130" style="height:170px;border-radius:12px"></div>
+   <div><div class="b">aria-solitaire-01.jpg</div><div class="xs mut">Uploaded 3 Nov 2026</div></div>
+   <div><div class="kv"><span>Size</span><span>1.2 MB</span></div><div class="kv"><span>Dimensions</span><span>2400 × 2400</span></div><div class="kv"><span>Used on</span><span style="color:var(--p6);font-weight:600">3 pages</span></div></div>
+   <div><div class="lbl">Image description <i data-i="info" data-s="12" data-c="#9A97AE"></i></div><div class="ta">Diamond solitaire ring in 18k yellow gold on a cream background</div><div class="hint">Helps Google and visually impaired visitors understand the photo.</div></div>
+   <span class="btn sm aibtn" style="align-self:flex-start"><i data-i="sparkles" data-s="13"></i>Suggest description</span>
+   <div class="row g8" style="margin-top:auto"><span class="btn f1" style="justify-content:center"><i data-i="download" data-s="14"></i>Download</span><span class="btn f1" style="justify-content:center;color:var(--err)"><i data-i="trash" data-s="14"></i>Delete</span></div>
+  </aside>
+ </div>
+</div></div>
+<script src="shell.js"></script><script src="icons.js"></script></body></html>

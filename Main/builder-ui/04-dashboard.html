@@ -1,0 +1,84 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css">
+<style>
+.kpi{padding:14px 16px}.kpi .v{font-size:22px;font-weight:700;letter-spacing:-.02em;margin:6px 0 2px}
+.up{color:var(--ok);font-weight:600;font-size:11.5px;display:inline-flex;align-items:center;gap:3px}
+.qa{display:flex;align-items:center;gap:10px;padding:11px 12px;border:1px solid var(--line);border-radius:12px;background:#fff}
+.qa .ic2{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;flex:none}
+.act{display:flex;gap:10px;padding:9px 0;border-bottom:1px solid var(--line);align-items:flex-start}.act:last-child{border:none}
+.act .ic2{width:28px;height:28px;border-radius:8px;display:grid;place-items:center;flex:none}
+.prog{height:6px;border-radius:9px;background:var(--p2)}.prog div{height:100%;border-radius:9px;background:var(--p)}
+.chk2{display:flex;align-items:center;gap:9px;padding:6px 0;font-size:12.5px}
+.ok-c{width:18px;height:18px;border-radius:50%;background:var(--ok);display:grid;place-items:center;color:#fff;flex:none}
+.todo-c{width:18px;height:18px;border-radius:50%;border:1.5px dashed #C9C5D6;flex:none}
+</style></head><body data-active="Dashboard">
+<div class="shell"><div class="main">
+ <div class="top"><div><div class="b md">Good morning, Priya 👋</div><div class="xs mut">Here’s how Ivy &amp; Gold is doing today</div></div></div>
+ <div class="content col g16">
+  <!-- site card -->
+  <div class="card row g20" style="padding:16px;align-items:stretch">
+   <div class="jw a" data-j="neck" data-w="90" style="width:230px;height:132px;border-radius:12px;border:1px solid var(--line)"></div>
+   <div class="f1 col" style="justify-content:space-between">
+    <div>
+     <div class="row g8"><h2 style="font-size:17px">Ivy &amp; Gold Jewellery</h2><span class="pill ok"><span class="dot"></span>Live</span></div>
+     <div class="row g6 sm" style="margin-top:6px;color:var(--p6);font-weight:600"><i data-i="globe" data-s="14"></i>ivyandgold.com <i data-i="ext" data-s="12"></i></div>
+     <div class="row g16 xs mut" style="margin-top:8px"><span class="row g4"><i data-i="clock" data-s="12"></i>Last published 2 hours ago</span><span class="row g4"><i data-i="lock" data-s="12"></i>SSL secure</span><span class="row g4"><i data-i="files" data-s="12"></i>10 pages · 48 products</span></div>
+    </div>
+    <div class="row g8"><span class="btn pr"><i data-i="pen" data-s="14"></i>Edit Website</span><span class="btn"><i data-i="eye" data-s="14"></i>View Live Site</span><span class="btn"><i data-i="rocket" data-s="14"></i>Republish</span><span class="btn icon"><i data-i="moreh" data-s="15"></i></span></div>
+   </div>
+   <div style="width:300px;border-left:1px solid var(--line);padding-left:20px" class="col">
+    <div class="row sb"><span class="b">Website setup</span><span class="b" style="color:var(--p6)">80%</span></div>
+    <div class="prog" style="margin:8px 0 6px"><div style="width:80%"></div></div>
+    <div class="chk2"><span class="ok-c"><i data-i="check" data-s="11"></i></span><span class="mut" style="text-decoration:line-through">Add your logo &amp; business details</span></div>
+    <div class="chk2"><span class="ok-c"><i data-i="check" data-s="11"></i></span><span class="mut" style="text-decoration:line-through">Add at least 5 products</span></div>
+    <div class="chk2"><span class="todo-c"></span><span class="b">Write your FAQ page</span><span class="pill p" style="margin-left:auto;height:20px"><i data-i="sparkles" data-s="10"></i>AI can help</span></div>
+   </div>
+  </div>
+  <!-- KPIs -->
+  <div class="row g16">
+   <div class="card kpi f1"><div class="row sb sm mut">Visitors (30 days)<i data-i="users" data-s="15"></i></div><div class="v">12,480</div><span class="up"><i data-i="trend" data-s="12"></i>18.2%</span> <span class="xs mut">vs last month</span></div>
+   <div class="card kpi f1"><div class="row sb sm mut">Orders<i data-i="bag" data-s="15"></i></div><div class="v">326</div><span class="up"><i data-i="trend" data-s="12"></i>9.4%</span> <span class="xs mut">vs last month</span></div>
+   <div class="card kpi f1"><div class="row sb sm mut">Revenue<i data-i="dollar" data-s="15"></i></div><div class="v">₹18.6L</div><span class="up"><i data-i="trend" data-s="12"></i>12.1%</span> <span class="xs mut">vs last month</span></div>
+   <div class="card kpi f1"><div class="row sb sm mut">New enquiries<i data-i="inbox" data-s="15"></i></div><div class="v">24</div><span class="xs" style="color:var(--warn);font-weight:600">4 waiting for reply</span></div>
+  </div>
+  <div class="row g16 f1" style="align-items:stretch;min-height:0">
+   <!-- chart -->
+   <div class="card f1" style="padding:16px 18px;flex:1.5">
+    <div class="row sb"><div><h2>Website visitors</h2><div class="xs mut">Last 30 days</div></div><div class="seg"><span>7D</span><span class="on">30D</span><span>90D</span></div></div>
+    <svg viewBox="0 0 560 170" style="width:100%;height:178px;margin-top:6px">
+     <defs><linearGradient id="ar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7C3AED" stop-opacity=".18"/><stop offset="1" stop-color="#7C3AED" stop-opacity="0"/></linearGradient></defs>
+     <g stroke="#EFEDF5" stroke-width="1"><line x1="30" y1="20" x2="560" y2="20"/><line x1="30" y1="65" x2="560" y2="65"/><line x1="30" y1="110" x2="560" y2="110"/><line x1="30" y1="150" x2="560" y2="150"/></g>
+     <g font-size="9" fill="#9A97AE" font-family="Plus Jakarta Sans"><text x="0" y="23">600</text><text x="0" y="68">400</text><text x="0" y="113">200</text><text x="8" y="153">0</text><text x="30" y="166">Oct 14</text><text x="160" y="166">Oct 21</text><text x="290" y="166">Oct 28</text><text x="420" y="166">Nov 4</text><text x="525" y="166">Nov 11</text></g>
+     <path d="M30 110 L60 98 L90 104 L120 86 L150 92 L180 74 L210 80 L240 70 L270 76 L300 58 L330 64 L360 50 L390 56 L420 44 L450 52 L480 36 L510 40 L540 26 L560 30 L560 150 L30 150Z" fill="url(#ar)"/>
+     <path d="M30 110 L60 98 L90 104 L120 86 L150 92 L180 74 L210 80 L240 70 L270 76 L300 58 L330 64 L360 50 L390 56 L420 44 L450 52 L480 36 L510 40 L540 26 L560 30" fill="none" stroke="#7C3AED" stroke-width="2.2" stroke-linejoin="round"/>
+     <path d="M30 128 L90 122 L150 118 L210 112 L270 108 L330 100 L390 98 L450 92 L510 86 L560 82" fill="none" stroke="#C4B5FD" stroke-width="1.6" stroke-dasharray="4 4"/>
+     <circle cx="480" cy="36" r="4.5" fill="#fff" stroke="#7C3AED" stroke-width="2.2"/>
+     <g transform="translate(430 -2)"><rect width="100" height="30" rx="6" fill="#16122B"/><text x="9" y="13" fill="#B9B4D0" font-size="8.5" font-family="Plus Jakarta Sans">Nov 8</text><text x="9" y="24" fill="#fff" font-size="10" font-weight="700" font-family="Plus Jakarta Sans">542 visitors</text></g>
+    </svg>
+    <div class="divider" style="margin:6px 0 10px"></div>
+    <div class="row sb" style="margin-bottom:6px"><span class="b sm">Most visited pages</span><span class="xs mut">Views</span></div>
+    <div class="col g8 sm">
+     <div class="row g10"><span style="width:120px">Home</span><div class="f1" style="height:6px;border-radius:9px;background:var(--p1)"><div style="width:92%;height:100%;border-radius:9px;background:var(--p)"></div></div><b style="width:50px;text-align:right">5,820</b></div>
+     <div class="row g10"><span style="width:120px">Shop / Collections</span><div class="f1" style="height:6px;border-radius:9px;background:var(--p1)"><div style="width:64%;height:100%;border-radius:9px;background:#9F7AEA"></div></div><b style="width:50px;text-align:right">3,940</b></div>
+     <div class="row g10"><span style="width:120px">Aria Solitaire Ring</span><div class="f1" style="height:6px;border-radius:9px;background:var(--p1)"><div style="width:38%;height:100%;border-radius:9px;background:#C4B5FD"></div></div><b style="width:50px;text-align:right">1,610</b></div>
+    </div>
+   </div>
+   <!-- quick actions -->
+   <div class="col g10" style="width:270px">
+    <h2>Quick actions</h2>
+    <div class="qa"><span class="ic2" style="background:var(--p1);color:var(--p)"><i data-i="bag" data-s="16"></i></span><div class="f1"><div class="b">Add a product</div><div class="xs mut">Photos, price &amp; stock</div></div><i data-i="chevr" data-s="14" data-c="#9A97AE"></i></div>
+    <div class="qa"><span class="ic2" style="background:#EAF1FF;color:#2563EB"><i data-i="pen" data-s="16"></i></span><div class="f1"><div class="b">Write a blog post</div><div class="xs mut">Share news &amp; stories</div></div><i data-i="chevr" data-s="14" data-c="#9A97AE"></i></div>
+    <div class="qa"><span class="ic2" style="background:#E9F9EF;color:#16A34A"><i data-i="link" data-s="16"></i></span><div class="f1"><div class="b">Connect a domain</div><div class="xs mut">Use your own web address</div></div><i data-i="chevr" data-s="14" data-c="#9A97AE"></i></div>
+    <div class="qa"><span class="ic2" style="background:#FEF4E2;color:#D97706"><i data-i="sparkles" data-s="16"></i></span><div class="f1"><div class="b">Review my website</div><div class="xs mut">AI checks for missing info</div></div><i data-i="chevr" data-s="14" data-c="#9A97AE"></i></div>
+   </div>
+   <!-- activity -->
+   <div class="card" style="width:300px;padding:14px 16px">
+    <div class="row sb" style="margin-bottom:4px"><h2>Recent activity</h2><span class="xs b" style="color:var(--p6)">View all</span></div>
+    <div class="act"><span class="ic2" style="background:#E9F9EF;color:#16A34A"><i data-i="bag" data-s="14"></i></span><div class="f1"><div class="sm"><b>New order #1042</b> · ₹48,900</div><div class="xs mut">Aria Solitaire Ring · 8 min ago</div></div></div>
+    <div class="act"><span class="ic2" style="background:#FEF4E2;color:#D97706"><i data-i="mail" data-s="14"></i></span><div class="f1"><div class="sm"><b>Enquiry</b> from Ananya R.</div><div class="xs mut">“Do you do custom bridal sets?” · 1 h</div></div></div>
+    <div class="act"><span class="ic2" style="background:var(--p1);color:var(--p)"><i data-i="rocket" data-s="14"></i></span><div class="f1"><div class="sm"><b>Website published</b></div><div class="xs mut">3 pages updated · 2 h ago</div></div></div>
+    <div class="act"><span class="ic2" style="background:#EAF1FF;color:#2563EB"><i data-i="image" data-s="14"></i></span><div class="f1"><div class="sm"><b>12 photos</b> uploaded</div><div class="xs mut">Heritage Edit folder · Yesterday</div></div></div>
+   </div>
+  </div>
+ </div>
+</div></div>
+<script src="shell.js"></script><script src="icons.js"></script></body></html>

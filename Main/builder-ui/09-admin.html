@@ -1,0 +1,67 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css">
+<style>
+.side{background:#16122B;border-color:#16122B}
+.side .logo{color:#fff}.side .nav-sec{color:#6E6A85}
+.side .nav a{color:#C9C5DA}.side .nav a svg{color:#8D88A6}
+.side .nav a.on{background:rgba(167,139,250,.16);color:#fff}.side .nav a.on svg{color:#C4B5FD}
+.kpi{padding:14px 16px}.kpi .v{font-size:22px;font-weight:700;letter-spacing:-.02em;margin:6px 0 2px}
+.up{color:var(--ok);font-weight:600;font-size:11.5px}
+.tm{width:46px;height:32px;border-radius:6px;flex:none;border:1px solid var(--line)}
+.lg{display:inline-flex;align-items:center;gap:5px;font-size:11px;color:var(--mut)}.lg i{width:8px;height:8px;border-radius:2px;display:inline-block}
+</style></head><body data-active="Dashboard" data-admin>
+<div class="shell"><div class="main">
+ <div class="top"><div><div class="b md">Platform overview</div><div class="xs mut">All workspaces · updated 1 min ago</div></div><div class="seg" style="margin-left:24px"><span>Today</span><span class="on">30 days</span><span>Quarter</span></div></div>
+ <div class="content col g16">
+  <div class="row g16">
+   <div class="card kpi f1"><div class="row sb sm mut">Total users<i data-i="users" data-s="15"></i></div><div class="v">48,214</div><span class="up">↑ 6.8%</span> <span class="xs mut">+3,072 this month</span></div>
+   <div class="card kpi f1"><div class="row sb sm mut">Live websites<i data-i="globe" data-s="15"></i></div><div class="v">21,906</div><span class="up">↑ 4.1%</span> <span class="xs mut">1,284 published this week</span></div>
+   <div class="card kpi f1"><div class="row sb sm mut">Monthly revenue<i data-i="dollar" data-s="15"></i></div><div class="v">$184.2K</div><span class="up">↑ 11.3%</span> <span class="xs mut">MRR</span></div>
+   <div class="card kpi f1"><div class="row sb sm mut">AI cost (30d)<i data-i="cpu" data-s="15"></i></div><div class="v">$6,412</div><span class="xs" style="color:var(--warn);font-weight:600">78% of budget</span> <span class="xs mut">· 3.5% of revenue</span></div>
+   <div class="card kpi f1"><div class="row sb sm mut">Open tickets<i data-i="ticket" data-s="15"></i></div><div class="v">12</div><span class="xs mut">Avg first reply</span> <span class="xs b">38 min</span></div>
+  </div>
+  <div class="row g16" style="align-items:stretch">
+   <div class="card f1" style="padding:16px 18px;flex:1.6">
+    <div class="row sb"><div><h2>Sign-ups &amp; publishes</h2><div class="xs mut">Daily, last 30 days</div></div><div class="row g12"><span class="lg"><i style="background:#7C3AED"></i>New sign-ups</span><span class="lg"><i style="background:#C4B5FD"></i>Websites published</span></div></div>
+    <svg viewBox="0 0 600 170" style="width:100%;height:182px;margin-top:8px" font-family="Plus Jakarta Sans">
+     <g stroke="#EFEDF5"><line x1="30" y1="20" x2="600" y2="20"/><line x1="30" y1="65" x2="600" y2="65"/><line x1="30" y1="110" x2="600" y2="110"/><line x1="30" y1="150" x2="600" y2="150"/></g>
+     <g font-size="9" fill="#9A97AE"><text x="0" y="23">150</text><text x="0" y="68">100</text><text x="4" y="113">50</text><text x="12" y="153">0</text></g>
+     <g id="bars"></g>
+    </svg>
+   </div>
+   <div class="card" style="width:360px;padding:16px 18px">
+    <div class="row sb" style="margin-bottom:10px"><h2>AI usage by feature</h2><span class="xs b" style="color:var(--p6)">Details</span></div>
+    <div class="col g10 sm">
+     <div><div class="row sb"><span>Page content writing</span><b>$2,840</b></div><div style="height:6px;border-radius:9px;background:var(--p1);margin-top:5px"><div style="width:88%;height:100%;border-radius:9px;background:var(--p)"></div></div></div>
+     <div><div class="row sb"><span>Product descriptions</span><b>$1,620</b></div><div style="height:6px;border-radius:9px;background:var(--p1);margin-top:5px"><div style="width:52%;height:100%;border-radius:9px;background:#8B5CF6"></div></div></div>
+     <div><div class="row sb"><span>SEO improvements</span><b>$980</b></div><div style="height:6px;border-radius:9px;background:var(--p1);margin-top:5px"><div style="width:32%;height:100%;border-radius:9px;background:#A78BFA"></div></div></div>
+     <div><div class="row sb"><span>Translation</span><b>$612</b></div><div style="height:6px;border-radius:9px;background:var(--p1);margin-top:5px"><div style="width:20%;height:100%;border-radius:9px;background:#C4B5FD"></div></div></div>
+     <div><div class="row sb"><span>Image suggestions</span><b>$360</b></div><div style="height:6px;border-radius:9px;background:var(--p1);margin-top:5px"><div style="width:12%;height:100%;border-radius:9px;background:#DDD6FE"></div></div></div>
+    </div>
+    <div class="row g8 xs" style="margin-top:14px;padding:9px 10px;border-radius:10px;background:var(--warnbg);color:#92400E"><i data-i="alert" data-s="14"></i>Projected to reach monthly budget on 26 Nov</div>
+   </div>
+  </div>
+  <div class="row g16 f1" style="align-items:stretch;min-height:0">
+   <div class="card f1" style="overflow:hidden;flex:1.6">
+    <div class="row sb" style="padding:14px 16px 10px"><h2>Templates</h2><div class="row g8"><div class="inp ph" style="height:30px;width:180px"><i data-i="search" data-s="13"></i>Search</div><span class="btn sm pr"><i data-i="plus" data-s="13"></i>Add Template</span></div></div>
+    <table class="tbl">
+     <tr><th>Template</th><th>Category</th><th>Plan</th><th>Websites</th><th>Status</th><th></th></tr>
+     <tr><td><div class="row g10"><div class="tm jw a"></div><div><div class="b">Maison</div><div class="xs mut">10 pages · v2.4</div></div></div></td><td>Jewellery</td><td><span class="pill gr">Free</span></td><td><b>3,412</b></td><td><span class="pill ok"><span class="dot"></span>Live</span></td><td><i data-i="moreh" data-s="15" data-c="#9A97AE"></i></td></tr>
+     <tr><td><div class="row g10"><div class="tm" style="background:linear-gradient(135deg,#1F2937,#4B5563)"></div><div><div class="b">Bistro</div><div class="xs mut">8 pages · v1.9</div></div></div></td><td>Restaurant</td><td><span class="pill p">Premium</span></td><td><b>2,108</b></td><td><span class="pill ok"><span class="dot"></span>Live</span></td><td><i data-i="moreh" data-s="15" data-c="#9A97AE"></i></td></tr>
+     <tr><td><div class="row g10"><div class="tm" style="background:linear-gradient(135deg,#DCFCE7,#86EFAC)"></div><div><div class="b">FreshCart</div><div class="xs mut">9 pages · v1.0</div></div></div></td><td>Grocery</td><td><span class="pill gr">Free</span></td><td><b>—</b></td><td><span class="pill warn"><span class="dot"></span>In review</span></td><td><i data-i="moreh" data-s="15" data-c="#9A97AE"></i></td></tr>
+    </table>
+   </div>
+   <div class="card" style="width:360px;padding:14px 16px;overflow:hidden">
+    <div class="row sb" style="margin-bottom:6px"><h2>Needs attention</h2><span class="pill err">5</span></div>
+    <div class="row g10" style="padding:8px 0;border-bottom:1px solid var(--line)"><i data-i="ticket" data-s="15" data-c="#DC2626"></i><div class="f1"><div class="sm b">Urgent: Payment failed after upgrade</div><div class="xs mut">#T-2291 · Rahul M. · 12 min ago</div></div></div>
+    <div class="row g10" style="padding:8px 0;border-bottom:1px solid var(--line)"><i data-i="lock" data-s="15" data-c="#D97706"></i><div class="f1"><div class="sm b">SSL renewal failed for 3 domains</div><div class="xs mut">Publishing · auto-retry in 20 min</div></div></div>
+    <div class="row g10" style="padding:8px 0"><i data-i="shield" data-s="15" data-c="#D97706"></i><div class="f1"><div class="sm b">2 websites flagged for review</div><div class="xs mut">Content moderation queue</div></div></div>
+   </div>
+  </div>
+ </div>
+</div></div>
+<script src="shell.js"></script><script src="icons.js"></script>
+<script>
+const g=document.getElementById('bars');let h='';const a=[62,70,58,80,76,90,84,72,95,88,102,96,86,108,112,98,118,110,104,122,128,116,132,126,120,138,134,128,142,146];
+a.forEach((v,i)=>{const x=36+i*18.8,y1=150-v*0.86,b=v*0.55,y2=150-b*0.86;h+=`<rect x="${x}" y="${y1}" width="7" height="${150-y1}" rx="2" fill="#7C3AED"/><rect x="${x+8}" y="${y2}" width="7" height="${150-y2}" rx="2" fill="#C4B5FD"/>`});
+g.innerHTML=h+'<g font-size="9" fill="#9A97AE"><text x="34" y="166">Oct 14</text><text x="180" y="166">Oct 22</text><text x="330" y="166">Oct 30</text><text x="480" y="166">Nov 7</text></g>';
+</script></body></html>

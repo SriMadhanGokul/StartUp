@@ -1,0 +1,64 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css">
+<style>
+.step{display:flex;gap:12px;position:relative;padding-bottom:16px}
+.step .n{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:11.5px;font-weight:700;flex:none;z-index:1}
+.step .n.d{background:var(--ok);color:#fff}.step .n.c{background:var(--p);color:#fff;box-shadow:0 0 0 4px var(--p1)}.step .n.t{background:#F0EEF5;color:var(--mut)}
+.step:not(:last-child)::before{content:'';position:absolute;left:12.5px;top:26px;bottom:0;width:1.5px;background:var(--line2)}
+.dns td{font-family:ui-monospace,Consolas,monospace;font-size:12px}
+.copy{display:inline-flex;align-items:center;gap:4px;color:var(--p6);font-family:'Plus Jakarta Sans';font-weight:600;font-size:11.5px}
+.hist{display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid var(--line);font-size:12.5px}.hist:last-child{border:none}
+</style></head><body data-active="Publishing">
+<div class="shell"><div class="main">
+ <div class="top"><div class="b md">Publishing &amp; Domains</div></div>
+ <div class="content col g16">
+  <!-- status hero -->
+  <div class="card row g20" style="padding:18px 20px">
+   <div style="width:52px;height:52px;border-radius:14px;background:var(--okbg);color:var(--ok);display:grid;place-items:center"><i data-i="globe" data-s="24"></i></div>
+   <div class="f1">
+    <div class="row g8"><h2 style="font-size:17px">Your website is live</h2><span class="pill ok"><span class="dot"></span>Published</span><span class="pill warn">2 unpublished changes</span></div>
+    <div class="row g16 sm mut" style="margin-top:6px"><span class="row g6" style="color:var(--p6);font-weight:600"><i data-i="link" data-s="14"></i>https://ivyandgold.com</span><span class="row g6"><i data-i="clock" data-s="13"></i>Last published today at 9:42 AM</span><span class="row g6"><i data-i="lock" data-s="13" data-c="#16A34A"></i>Secure (SSL active)</span></div>
+   </div>
+   <span class="btn"><i data-i="ext" data-s="14"></i>View Live Site</span>
+   <span class="btn pr"><i data-i="refresh" data-s="14"></i>Republish Website</span>
+  </div>
+  <div class="row g16 f1" style="align-items:stretch;min-height:0">
+   <div class="col g16 f1">
+    <!-- addresses -->
+    <div class="card" style="padding:16px 18px">
+     <div class="row sb" style="margin-bottom:12px"><div><h2>Website addresses</h2><div class="xs mut">Where visitors can find your website</div></div><span class="btn sm"><i data-i="plus" data-s="13"></i>Connect a domain</span></div>
+     <div class="row g12" style="padding:11px 12px;border:1px solid var(--p3);background:var(--p05);border-radius:12px;margin-bottom:8px"><i data-i="globe" data-s="17" data-c="#7C3AED"></i><div class="f1"><div class="b row g6">ivyandgold.com <span class="pill p" style="height:19px;font-size:10px">Main address</span></div><div class="xs mut">Your custom domain · Connected 14 Sep 2026</div></div><span class="pill ok"><i data-i="check" data-s="11"></i>Connected</span><span class="pill ok"><i data-i="lock" data-s="11"></i>SSL active</span></div>
+     <div class="row g12" style="padding:11px 12px;border:1px solid var(--line);border-radius:12px;margin-bottom:8px"><i data-i="link" data-s="17" data-c="#6E6A85"></i><div class="f1"><div class="b">www.ivyandgold.in</div><div class="xs mut">Redirects to your main address</div></div><span class="pill warn"><i data-i="clock" data-s="11"></i>Verifying…</span><span class="pill gr">SSL pending</span></div>
+     <div class="row g12" style="padding:11px 12px;border:1px solid var(--line);border-radius:12px"><i data-i="layers" data-s="17" data-c="#6E6A85"></i><div class="f1"><div class="b">ivyandgold.lumora.site</div><div class="xs mut">Free Lumora address · always available</div></div><span class="pill ok"><i data-i="check" data-s="11"></i>Active</span></div>
+    </div>
+    <!-- DNS -->
+    <div class="card f1 col" style="padding:16px 18px;overflow:hidden">
+     <div class="row sb"><div><h2>Finish connecting www.ivyandgold.in</h2><div class="xs mut">Copy these two settings into your domain provider (e.g. GoDaddy). It can take up to 24 hours.</div></div><span class="btn sm"><i data-i="help" data-s="13"></i>Step-by-step guide</span></div>
+     <div class="card" style="margin-top:12px;box-shadow:none;overflow:hidden">
+      <table class="tbl dns"><tr><th>Type</th><th>Name</th><th>Value</th><th>Status</th></tr>
+       <tr><td><b>A</b></td><td>@</td><td>76.223.105.230 <span class="copy"><i data-i="copy" data-s="12"></i>Copy</span></td><td><span class="pill ok" style="font-family:'Plus Jakarta Sans'"><i data-i="check" data-s="11"></i>Found</span></td></tr>
+       <tr><td><b>CNAME</b></td><td>www</td><td>sites.lumora.app <span class="copy"><i data-i="copy" data-s="12"></i>Copy</span></td><td><span class="pill warn" style="font-family:'Plus Jakarta Sans'"><i data-i="clock" data-s="11"></i>Waiting</span></td></tr>
+      </table>
+     </div>
+     <div class="row g8" style="margin-top:12px"><span class="btn pr sm"><i data-i="refresh" data-s="13"></i>Check again</span><span class="xs mut">Last checked 2 minutes ago</span></div>
+     <div class="row g10" style="margin-top:auto;padding:11px 12px;border-radius:12px;background:var(--p05);border:1px solid var(--p2)"><i data-i="msg" data-s="16" data-c="#7C3AED"></i><div class="f1"><div class="sm b">Stuck? We can do it for you.</div><div class="xs mut">Share access with our support team and we will connect your domain within a day.</div></div><span class="btn sm">Get help</span></div>
+    </div>
+   </div>
+   <div class="col g16" style="width:340px">
+    <div class="card" style="padding:16px 18px">
+     <h2 style="margin-bottom:12px">Connection progress</h2>
+     <div class="step"><span class="n d"><i data-i="check" data-s="13"></i></span><div><div class="b sm">Domain added</div><div class="xs mut">www.ivyandgold.in</div></div></div>
+     <div class="step"><span class="n c">2</span><div><div class="b sm">Update DNS settings</div><div class="xs mut">1 of 2 settings found</div></div></div>
+     <div class="step"><span class="n t">3</span><div><div class="b sm">Domain verified</div><div class="xs mut">We check automatically</div></div></div>
+     <div class="step"><span class="n t">4</span><div><div class="b sm">Secure certificate (SSL)</div><div class="xs mut">Free, added for you</div></div></div>
+    </div>
+    <div class="card f1" style="padding:14px 18px">
+     <div class="row sb"><h2>Publish history</h2><span class="xs b" style="color:var(--p6)">See all</span></div>
+     <div class="hist"><span class="pill ok" style="width:62px;justify-content:center">Live</span><div class="f1"><div class="b">Today, 9:42 AM</div><div class="xs mut">Updated Home, Shop</div></div></div>
+     <div class="hist"><span class="pill gr" style="width:62px;justify-content:center">v23</span><div class="f1"><div class="b">10 Nov, 6:15 PM</div><div class="xs mut">Added 6 products</div></div><span class="xs b" style="color:var(--p6)">Restore</span></div>
+     <div class="hist"><span class="pill gr" style="width:62px;justify-content:center">v22</span><div class="f1"><div class="b">7 Nov, 11:03 AM</div><div class="xs mut">New blog post</div></div><span class="xs b" style="color:var(--p6)">Restore</span></div>
+    </div>
+   </div>
+  </div>
+ </div>
+</div></div>
+<script src="shell.js"></script><script src="icons.js"></script></body></html>

@@ -1,0 +1,14 @@
+/* Extra published-site styles for the Ivy & Gold sample pages */
+.s-pghead{padding:26px 30px;background:#FBF6EF;text-align:center;border-bottom:1px solid #F0E9DF}
+.s-pghead .serif{font-size:28px;color:#231C17}
+.s-crumb{font-size:10.5px;color:#9C8B78;margin-bottom:6px}
+.s-wrap{padding:22px 30px}
+.s-h2{font-family:'Playfair Display',serif;font-size:20px;color:#231C17}
+.s-p{font-size:11.5px;line-height:1.7;color:#6B5E52}
+.s-in{height:34px;border:1px solid #E5DCCF;background:#fff;border-radius:2px;font-size:11px;color:#9C8B78;display:flex;align-items:center;padding:0 10px}
+.s-chip{font-size:10.5px;padding:5px 11px;border:1px solid #E5DCCF;border-radius:99px;color:#4E443C;background:#fff}
+.s-chip.on{background:#231C17;border-color:#231C17;color:#fff}
+.s-card b{display:block;font-size:11.5px;font-weight:600;margin-top:7px;color:#2B2420}
+.s-card span{font-size:11px;color:#8C6A2B;font-weight:600}
+.s-foot{background:#231C17;color:#CDBFAE;padding:22px 30px;display:flex;justify-content:space-between;font-size:10.5px}
+.s-foot b{color:#F2E8D0;font-family:'Playfair Display',serif;font-size:16px;font-weight:500}

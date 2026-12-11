@@ -1,0 +1,95 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css">
+<style>
+.chips{display:flex;gap:6px;flex-wrap:nowrap}
+.chip{height:32px;padding:0 13px;border-radius:99px;border:1px solid var(--line2);background:#fff;display:flex;align-items:center;gap:6px;font-weight:600;font-size:12px;color:var(--ink2);white-space:nowrap}
+.chip.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.chip .n{font-size:10.5px;color:var(--mut2);font-weight:600}.chip.on .n{color:#B9B4D0}
+.tgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:16px}
+.tc{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:var(--sh);position:relative}
+.tc.hl{box-shadow:0 0 0 2px var(--p),var(--sh2)}
+.tprev{height:196px;padding:14px 14px 0;background:#F5F3FA;position:relative;overflow:hidden}
+.mini{background:#fff;border-radius:8px 8px 0 0;height:100%;overflow:hidden;box-shadow:0 4px 18px rgba(22,18,43,.10)}
+.mnav{height:20px;display:flex;align-items:center;justify-content:space-between;padding:0 10px;font-size:8px;font-weight:700}
+.mnav i{display:inline-block;width:14px;height:3px;border-radius:2px;background:currentColor;opacity:.35;margin-left:4px}
+.mhero{height:96px;display:flex;align-items:center;padding:0 12px;gap:10px}
+.mhero .t{flex:1}.mhero .t b{display:block;font-size:12px;line-height:1.15;margin-bottom:5px}
+.mhero .t span{display:block;height:3px;border-radius:2px;background:currentColor;opacity:.25;margin-bottom:3px}
+.mhero .bt{display:inline-block;margin-top:5px;height:10px;width:42px;border-radius:2px}
+.mhero .pic{width:42%;height:76px;border-radius:4px}
+.mrow{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;padding:8px 12px}.mrow div{height:40px;border-radius:3px}
+.mob{position:absolute;right:16px;bottom:-10px;width:62px;height:118px;border-radius:12px;background:#fff;border:3px solid #1F1A33;overflow:hidden;box-shadow:0 8px 20px rgba(0,0,0,.18)}
+.tbody{padding:12px 14px 14px}
+.over{position:absolute;inset:0 0 auto 0;height:196px;background:rgba(22,18,43,.45);display:flex;align-items:center;justify-content:center;gap:8px;backdrop-filter:blur(1px)}
+.badge{position:absolute;top:22px;left:22px;z-index:2}
+</style></head><body data-active="Templates">
+<div class="shell"><div class="main">
+ <div class="top"><div class="row g8 sm mut">My Websites <i data-i="chevr" data-s="13"></i> <span class="b" style="color:var(--ink)">New website</span></div></div>
+ <div class="content" style="padding-top:18px">
+  <div class="row sb" style="align-items:flex-end">
+   <div><div class="row g8" style="margin-bottom:6px"><span class="pill p">Step 3 of 5</span><span class="xs mut">Business info ✓ · Category ✓ · <b style="color:var(--ink2)">Template</b> · Content · Publish</span></div><h1>Pick a design you love</h1><div class="mut" style="margin-top:4px">Every template is fully editable. You can change colours, fonts and pages any time.</div></div>
+   <div class="row g8"><div class="inp ph" style="width:250px"><i data-i="search" data-s="15"></i>Search templates</div><div class="seg"><span class="on">All</span><span>Free</span><span><i data-i="crown" data-s="13"></i>Premium</span></div></div>
+  </div>
+  <div class="chips" style="margin-top:16px">
+   <span class="chip">All <span class="n">128</span></span><span class="chip on">Jewellery <span class="n">14</span></span><span class="chip">Fashion <span class="n">22</span></span><span class="chip">Restaurant <span class="n">16</span></span><span class="chip">Grocery <span class="n">9</span></span><span class="chip">Business <span class="n">18</span></span><span class="chip">Portfolio <span class="n">12</span></span><span class="chip">Real Estate <span class="n">8</span></span><span class="chip">Education <span class="n">10</span></span><span class="chip">Agency <span class="n">11</span></span><span class="chip">Ecommerce <span class="n">24</span></span>
+  </div>
+  <div class="tgrid">
+   <!-- 1 -->
+   <div class="tc hl">
+    <span class="pill ok badge"><i data-i="sparkles" data-s="11"></i>Best match</span>
+    <div class="tprev"><div class="mini" style="background:#FFFCF8;color:#231C17"><div class="mnav serif"><span>Ivy &amp; Gold</span><span><i></i><i></i><i></i><i></i></span></div>
+     <div class="mhero" style="background:#FBF6EF"><div class="t"><b class="serif" style="font-weight:500">Timeless pieces,<br>made to treasure</b><span style="width:90%"></span><span style="width:70%"></span><span class="bt" style="background:#231C17"></span></div><div class="pic jw a" data-j="neck" data-w="60"></div></div>
+     <div class="mrow"><div class="jw a"></div><div class="jw d"></div><div class="jw f"></div><div class="jw b"></div></div></div>
+     <div class="mob"><div style="height:44px" class="jw a"></div><div style="padding:5px"><div style="height:3px;background:#ddd;margin-bottom:3px;border-radius:2px"></div><div style="height:3px;width:60%;background:#ddd;border-radius:2px"></div></div></div>
+     <div class="over"><span class="btn"><i data-i="eye" data-s="14"></i>View Demo</span><span class="btn pr">Use This Template</span></div>
+    </div>
+    <div class="tbody row sb"><div><div class="b md">Maison</div><div class="xs mut">Jewellery · 10 pages · Online store</div></div><span class="pill gr">Free</span></div>
+   </div>
+   <!-- 2 -->
+   <div class="tc">
+    <div class="tprev"><div class="mini" style="background:#0F0E0D;color:#E9D9B8"><div class="mnav serif" style="color:#E9D9B8"><span>NOIR GEMS</span><span><i></i><i></i><i></i></span></div>
+     <div class="mhero"><div class="pic jw e" data-j="ring" data-w="56" style="width:48%"></div><div class="t"><b class="serif" style="font-weight:500">Brilliance,<br>after dark</b><span style="width:80%"></span><span class="bt" style="background:#C9A55A"></span></div></div>
+     <div class="mrow"><div class="jw e"></div><div class="jw e"></div><div class="jw e"></div><div class="jw e"></div></div></div>
+     <div class="mob" style="background:#0F0E0D"><div style="height:44px" class="jw e"></div></div>
+    </div>
+    <div class="tbody row sb"><div><div class="b md">Noir</div><div class="xs mut">Jewellery · 9 pages · Online store</div></div><span class="pill p"><i data-i="crown" data-s="11"></i>Premium</span></div>
+   </div>
+   <!-- 3 -->
+   <div class="tc">
+    <div class="tprev"><div class="mini" style="background:#fff;color:#1E293B"><div class="mnav"><span>LUMEN &amp; CO.</span><span><i></i><i></i><i></i><i></i></span></div>
+     <div class="mhero" style="background:#EEF2F6;justify-content:center;text-align:center"><div class="t" style="max-width:70%"><b>Everyday fine jewellery</b><span style="width:80%;margin:0 auto 3px"></span><span class="bt" style="background:#1E293B"></span></div></div>
+     <div class="mrow"><div class="jw c"></div><div class="jw c"></div><div class="jw d"></div><div class="jw c"></div></div></div>
+     <div class="mob"><div style="height:44px" class="jw c"></div></div>
+    </div>
+    <div class="tbody row sb"><div><div class="b md">Lumen</div><div class="xs mut">Jewellery · 8 pages · Minimal</div></div><span class="pill gr">Free</span></div>
+   </div>
+   <!-- 4 -->
+   <div class="tc">
+    <div class="tprev"><div class="mini" style="background:#FDF6F3;color:#5B2B2B"><div class="mnav serif"><span>Rosé Atelier</span><span><i></i><i></i><i></i></span></div>
+     <div class="mhero"><div class="t"><b class="serif" style="font-weight:500;font-style:italic">For the bride<br>in bloom</b><span style="width:80%"></span><span class="bt" style="background:#B76E79"></span></div><div class="pic jw d" data-j="ear" data-w="64"></div></div>
+     <div class="mrow"><div class="jw d"></div><div class="jw d"></div><div class="jw a"></div><div class="jw d"></div></div></div>
+     <div class="mob"><div style="height:44px" class="jw d"></div></div>
+    </div>
+    <div class="tbody row sb"><div><div class="b md">Rosé</div><div class="xs mut">Jewellery · Bridal · 10 pages</div></div><span class="pill p"><i data-i="crown" data-s="11"></i>Premium</span></div>
+   </div>
+   <!-- 5 -->
+   <div class="tc">
+    <div class="tprev"><div class="mini" style="background:#F7F3EA;color:#2F3B2A"><div class="mnav"><span>HERITAGE</span><span><i></i><i></i><i></i><i></i></span></div>
+     <div class="mhero" style="background:#2F3B2A;color:#F2E8D0"><div class="t"><b class="serif" style="font-weight:500">Temple gold,<br>reimagined</b><span style="width:80%"></span><span class="bt" style="background:#D9B26A"></span></div><div class="pic jw f" data-j="bang" data-w="62"></div></div>
+     <div class="mrow"><div class="jw f"></div><div class="jw f"></div><div class="jw a"></div><div class="jw f"></div></div></div>
+     <div class="mob"><div style="height:44px;background:#2F3B2A"></div></div>
+    </div>
+    <div class="tbody row sb"><div><div class="b md">Heritage</div><div class="xs mut">Jewellery · Traditional · 10 pages</div></div><span class="pill gr">Free</span></div>
+   </div>
+   <!-- 6 -->
+   <div class="tc">
+    <div class="tprev"><div class="mini" style="background:#fff;color:#111"><div class="mnav"><span>ORBIT</span><span><i></i><i></i><i></i></span></div>
+     <div class="mhero" style="gap:6px;padding:0 8px"><div class="pic jw b" data-j="neck" data-w="50" style="width:33%"></div><div class="pic jw a" data-j="ring" data-w="44" style="width:33%"></div><div class="pic jw c" data-j="ear" data-w="50" style="width:33%"></div></div>
+     <div class="mrow"><div style="background:#F2F2F2"></div><div style="background:#F2F2F2"></div><div style="background:#F2F2F2"></div><div style="background:#F2F2F2"></div></div></div>
+     <div class="mob"><div style="height:44px" class="jw b"></div></div>
+    </div>
+    <div class="tbody row sb"><div><div class="b md">Orbit</div><div class="xs mut">Jewellery · Modern store · 7 pages</div></div><span class="pill gr">Free</span></div>
+   </div>
+  </div>
+ </div>
+</div></div>
+<script src="shell.js"></script><script src="icons.js"></script></body></html>

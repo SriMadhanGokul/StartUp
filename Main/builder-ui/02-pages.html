@@ -1,0 +1,101 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css"><link rel="stylesheet" href="editor.css">
+<style>
+.lp{width:300px}
+.pc{display:flex;align-items:center;gap:10px;padding:4px 8px;border-radius:11px;border:1px solid transparent;position:relative}
+.pc.on{background:var(--p05);border-color:var(--p3)}
+.pth{width:46px;height:32px;border-radius:6px;border:1px solid var(--line);background:#FFFCF8;overflow:hidden;flex:none;display:flex;flex-direction:column;padding:4px;gap:2px}
+.pth i{display:block;height:3px;border-radius:2px;background:#E8DCCB}
+.pth .im{flex:1;border-radius:3px;background:linear-gradient(135deg,#F2E6D3,#D9BE92)}
+.pc .nm{font-size:12.5px;font-weight:600;color:var(--ink)}
+.pc .st{font-size:11px;color:var(--mut);display:flex;align-items:center;gap:6px;margin-top:2px}
+.grpl{font-size:10.5px;font-weight:700;color:var(--mut2);letter-spacing:.08em;text-transform:uppercase;margin:9px 4px 4px}
+.menu{position:absolute;left:250px;top:30px;width:200px;background:#fff;border:1px solid var(--line2);border-radius:12px;box-shadow:0 16px 40px rgba(40,20,90,.16);padding:6px;z-index:10}
+.menu div{display:flex;align-items:center;gap:9px;height:32px;padding:0 9px;border-radius:7px;font-size:12.5px;font-weight:500;color:var(--ink2)}
+.menu div.h{background:#F6F4FB}
+.menu .dz{color:var(--err)}
+.ab-hero{display:flex;gap:26px;padding:34px 30px;background:#FBF6EF;align-items:center}
+.ab-img{width:300px;height:230px;border-radius:4px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid #F0E9DF;border-bottom:1px solid #F0E9DF;background:#fff}
+.stats div{padding:18px 30px;border-right:1px solid #F0E9DF}.stats b{font-family:'Playfair Display',serif;font-size:26px;font-weight:500;display:block;color:#231C17}.stats span{font-size:11px;color:#8A7C6E}
+.story{display:flex;gap:30px;padding:26px 30px}
+.team{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;flex:1.3}
+.team div{font-size:11px}.team .ph{height:120px;border-radius:4px;margin-bottom:8px}
+.setrow{display:flex;align-items:center;justify-content:space-between;padding:11px 0;border-bottom:1px solid var(--line)}
+</style></head><body>
+<div class="ed">
+ <header class="etop">
+  <div class="row g12" style="width:336px">
+   <div class="logo"><div class="mk"><i data-i="layers"></i></div>Lumora</div><div class="vsep"></div>
+   <div class="col"><div class="row g6 b md">Ivy &amp; Gold Jewellery <i data-i="chevd" data-s="14" data-c="#9A97AE"></i></div><div class="xs mut row g4"><span class="pill gr" style="height:17px;font-size:10px;padding:0 6px">Draft</span>ivyandgold.lumora.site</div></div>
+  </div>
+  <div class="row g8 f1" style="justify-content:center">
+   <div class="seg"><span class="on"><i data-i="monitor" data-s="15"></i>Desktop</span><span><i data-i="tablet" data-s="15"></i>Tablet</span><span><i data-i="phone" data-s="15"></i>Mobile</span></div>
+   <div class="vsep"></div><span class="btn icon ghost"><i data-i="undo"></i></span><span class="btn icon ghost" style="opacity:.45"><i data-i="redo"></i></span><span class="sm mut" style="margin-left:4px">100%</span>
+  </div>
+  <div class="row g8"><span class="btn aibtn"><i data-i="sparkles"></i>AI Assistant</span><span class="btn"><i data-i="save"></i>Save Draft</span><span class="btn"><i data-i="eye"></i>Preview</span><span class="btn pr"><i data-i="rocket"></i>Publish Website</span></div>
+ </header>
+ <div class="ebody">
+  <nav class="rail">
+   <a><i data-i="home" data-s="19"></i>Home</a><a class="on"><i data-i="files" data-s="19"></i>Pages</a><a><i data-i="blocks" data-s="19"></i>Sections</a><a><i data-i="palette" data-s="19"></i>Design</a><a><i data-i="puzzle" data-s="19"></i>Widgets</a><a><i data-i="bag" data-s="19"></i>Products</a><a><i data-i="image" data-s="19"></i>Media</a>
+   <div class="f1"></div><a><i data-i="settings" data-s="19"></i>Settings</a><a><i data-i="help" data-s="19"></i>Help</a>
+  </nav>
+  <aside class="lp" style="position:relative">
+   <div class="lp-h"><div><h2>Pages</h2><div class="xs mut" style="margin-top:2px">10 pages · drag to reorder</div></div><span class="btn sm pr"><i data-i="plus" data-s="14"></i>Add Page</span></div>
+   <div class="grpl">Main menu</div>
+   <div class="pc"><i data-i="drag" data-s="14" data-c="#C4C1D2"></i><div class="pth"><i style="width:60%"></i><div class="im"></div></div><div class="f1"><div class="nm row g6">Home <i data-i="home" data-s="12" data-c="#9A97AE"></i></div><div class="st"><span class="pill ok" style="height:17px;font-size:10px"><span class="dot"></span>Published</span></div></div><i data-i="more" data-s="15" data-c="#9A97AE"></i></div>
+   <div class="pc on"><i data-i="drag" data-s="14" data-c="#A78BFA"></i><div class="pth"><i style="width:40%"></i><div class="im" style="background:linear-gradient(135deg,#EDE3D6,#C8B396)"></div></div><div class="f1"><div class="nm">About Us</div><div class="st"><span class="pill ok" style="height:17px;font-size:10px"><span class="dot"></span>Published</span></div></div><span class="btn sm icon" style="background:#fff"><i data-i="more" data-s="15"></i></span>
+    <div class="menu">
+     <div><i data-i="pen" data-s="14"></i>Edit page</div><div class="h"><i data-i="type" data-s="14"></i>Rename</div><div><i data-i="copy" data-s="14"></i>Duplicate</div><div><i data-i="eyeoff" data-s="14"></i>Hide from menu</div><div><i data-i="search" data-s="14"></i>SEO settings</div>
+     <div class="divider" style="height:1px;padding:0;margin:4px 0"></div><div class="dz"><i data-i="trash" data-s="14"></i>Delete page</div>
+    </div>
+   </div>
+   <div class="pc"><i data-i="drag" data-s="14" data-c="#C4C1D2"></i><div class="pth"><i style="width:50%"></i><div class="im" style="background:repeating-linear-gradient(90deg,#EADAC2 0 10px,#fff 10px 12px)"></div></div><div class="f1"><div class="nm">Shop / Collections</div><div class="st"><span class="pill ok" style="height:17px;font-size:10px"><span class="dot"></span>Published</span></div></div><i data-i="more" data-s="15" data-c="#9A97AE"></i></div>
+   <div class="pc"><i data-i="drag" data-s="14" data-c="#C4C1D2"></i><div class="pth"><i style="width:45%"></i><div class="im" style="background:linear-gradient(135deg,#EFE9DD,#CDB28A)"></div></div><div class="f1"><div class="nm">Gallery</div><div class="st"><span class="pill warn" style="height:17px;font-size:10px"><span class="dot"></span>Draft</span></div></div><i data-i="more" data-s="15" data-c="#9A97AE"></i></div>
+   <div class="pc"><i data-i="drag" data-s="14" data-c="#C4C1D2"></i><div class="pth"><i style="width:55%"></i><i></i><i style="width:80%"></i><i></i></div><div class="f1"><div class="nm">Blog</div><div class="st"><span class="pill ok" style="height:17px;font-size:10px"><span class="dot"></span>Published</span></div></div><i data-i="more" data-s="15" data-c="#9A97AE"></i></div>
+   <div class="pc"><i data-i="drag" data-s="14" data-c="#C4C1D2"></i><div class="pth"><i style="width:40%"></i><i></i><i style="width:70%"></i><i style="width:90%"></i></div><div class="f1"><div class="nm">FAQ</div><div class="st"><span class="pill ok" style="height:17px;font-size:10px"><span class="dot"></span>Published</span></div></div><i data-i="more" data-s="15" data-c="#9A97AE"></i></div>
+   <div class="pc"><i data-i="drag" data-s="14" data-c="#C4C1D2"></i><div class="pth"><i style="width:50%"></i><div class="im" style="background:#F3EEE6"></div></div><div class="f1"><div class="nm">Contact Us</div><div class="st"><span class="pill ok" style="height:17px;font-size:10px"><span class="dot"></span>Published</span></div></div><i data-i="more" data-s="15" data-c="#9A97AE"></i></div>
+   <div class="grpl">Footer only</div>
+   <div class="pc"><i data-i="drag" data-s="14" data-c="#C4C1D2"></i><div class="pth"><i style="width:40%"></i><i></i><i></i><i style="width:60%"></i></div><div class="f1"><div class="nm">Privacy Policy</div><div class="st"><span class="pill gr" style="height:17px;font-size:10px"><i data-i="eyeoff" data-s="10"></i>Not in menu</span></div></div><i data-i="more" data-s="15" data-c="#9A97AE"></i></div>
+   <div class="pc"><i data-i="drag" data-s="14" data-c="#C4C1D2"></i><div class="pth"><i style="width:40%"></i><i></i><i></i><i style="width:60%"></i></div><div class="f1"><div class="nm">Terms &amp; Conditions</div><div class="st"><span class="pill gr" style="height:17px;font-size:10px"><i data-i="eyeoff" data-s="10"></i>Not in menu</span></div></div><i data-i="more" data-s="15" data-c="#9A97AE"></i></div>
+   <div class="grpl">Smart templates</div>
+   <div class="pc"><span class="si" style="width:46px;height:32px;border-radius:6px;background:var(--p1);color:var(--p)"><i data-i="bag" data-s="16"></i></span><div class="f1"><div class="nm">Product Details</div><div class="st">Used by all 48 products</div></div><span class="pill p" style="height:18px;font-size:10px"><i data-i="zap" data-s="10"></i>Auto</span></div>
+   <div class="pc"><span class="si" style="width:46px;height:32px;border-radius:6px;background:var(--p1);color:var(--p)"><i data-i="book" data-s="16"></i></span><div class="f1"><div class="nm">Blog Post</div><div class="st">Used by all 12 articles</div></div><span class="pill p" style="height:18px;font-size:10px"><i data-i="zap" data-s="10"></i>Auto</span></div>
+  </aside>
+  <main class="canvas">
+   <div class="frame"><div class="site">
+    <div class="s-nav"><div class="serif" style="font-size:19px;font-weight:600">Ivy <span style="color:#B08A3E">&amp;</span> Gold</div><div class="row g20 s-links"><span>Home</span><span style="color:#231C17;font-weight:700;border-bottom:1px solid">About</span><span>Shop</span><span>Gallery</span><span>Journal</span><span>FAQ</span><span>Contact</span></div><div class="row g12"><i data-i="search" data-s="15"></i><i data-i="heart" data-s="15"></i><i data-i="bag" data-s="15"></i></div></div>
+    <div class="ab-hero">
+     <div class="f1"><div class="eyebrow">OUR STORY · SINCE 1987</div><div class="serif" style="font-size:31px;line-height:1.15;color:#231C17">Three generations of<br>goldsmiths, one promise.</div><p class="hero-p" style="max-width:380px">What began as a small workshop in Johari Bazaar is now a family atelier creating heirloom jewellery for over 40,000 families across India.</p><span class="s-btn">Visit Our Atelier</span></div>
+     <div class="jw f ab-img" data-j="bang" data-w="170"></div>
+    </div>
+    <div class="stats"><div><b>38+</b><span>Years of craftsmanship</span></div><div><b>40,000+</b><span>Happy families</span></div><div><b>100%</b><span>Hallmarked gold</span></div></div>
+    <div class="story">
+     <div class="f1"><div class="eyebrow">MEET THE ARTISANS</div><div class="serif" style="font-size:21px;margin-bottom:8px">The hands behind every piece</div><p style="font-size:11.5px;line-height:1.6;color:#6B5E52">Each design is sketched, cast and set by hand in our Jaipur studio by master karigars trained in traditional techniques.</p></div>
+     <div class="team"><div><div class="jw b ph"></div><b>Rakesh Soni</b><div style="color:#8A7C6E">Master Goldsmith</div></div><div><div class="jw d ph"></div><b>Meera Soni</b><div style="color:#8A7C6E">Head Designer</div></div><div><div class="jw c ph"></div><b>Arjun Soni</b><div style="color:#8A7C6E">Gemologist</div></div></div>
+    </div>
+   </div></div>
+  </main>
+  <aside class="rp">
+   <div class="rp-h"><div class="row g8"><span class="si big"><i data-i="file" data-s="16"></i></span><div><div class="b md">About Us</div><div class="xs mut">Page settings</div></div></div><span class="pill ok"><span class="dot"></span>Published</span></div>
+   <div class="rp-b">
+    <div class="fld"><div class="lbl">Page name</div><div class="inp">About Us</div><div class="hint">Shown in your website menu.</div></div>
+    <div class="fld"><div class="lbl">Page address</div><div class="inp"><span class="mut2">ivyandgold.com/</span>about-us</div></div>
+    <div>
+     <div class="setrow"><div><div class="sm b">Show on website</div><div class="xs mut">Visitors can open this page</div></div><span class="tog on"></span></div>
+     <div class="setrow"><div><div class="sm b">Show in main menu</div><div class="xs mut">Adds a link in the top menu</div></div><span class="tog on"></span></div>
+     <div class="setrow"><div><div class="sm b">Show in footer</div><div class="xs mut">Adds a link at the bottom</div></div><span class="tog"></span></div>
+    </div>
+    <div class="fld"><div class="lbl">Google preview <span class="pill ok" style="height:18px;font-size:10px;margin-left:auto">Good</span></div>
+     <div style="border:1px solid var(--line);border-radius:10px;padding:10px 12px"><div class="xs" style="color:#3C7A3C">ivyandgold.com › about-us</div><div style="color:#1A0DAB;font-size:13.5px;margin:2px 0">Our Story – Ivy &amp; Gold Jewellery, Jaipur</div><div class="xs mut" style="line-height:1.45">Three generations of goldsmiths crafting hallmarked heirloom jewellery since 1987.</div></div>
+    </div>
+    <span class="btn" style="justify-content:center"><i data-i="search" data-s="14"></i>Edit SEO settings</span>
+   </div>
+  </aside>
+ </div>
+ <footer class="ebot">
+  <div class="row g8"><i data-i="cloudcheck" data-s="15" data-c="#16A34A"></i><span>All changes saved</span><span class="mut2">· just now</span></div>
+  <div class="mut">Viewing: About Us</div>
+  <div class="row g12"><span class="row g6 mut" style="font-weight:600"><i data-i="ext" data-s="14"></i>View Live Site</span><span class="btn sm pr"><i data-i="rocket" data-s="13"></i>Publish Website</span></div>
+ </footer>
+</div>
+<script src="icons.js"></script></body></html>
